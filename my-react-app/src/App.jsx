@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <h1 style={colour="red" , margin="auto"}>Hello world!</h1>
-      <p style={{text: "center"}}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus maiores, neque doloremque rerum natus aliquam cupiditate, quod est dolor dolores, molestiae eos ipsum suscipit eveniet inventore vero porro in iste!</p>
+      <p style={{}}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus maiores, neque doloremque rerum natus aliquam cupiditate, quod est dolor dolores, molestiae eos ipsum suscipit eveniet inventore vero porro in iste!</p>
     </>
   )
 }
